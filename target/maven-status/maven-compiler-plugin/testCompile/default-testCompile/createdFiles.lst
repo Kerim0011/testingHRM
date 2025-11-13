@@ -1,0 +1,7 @@
+com\qa\orangehrm\pages\LoginPage.class
+com\qa\orangehrm\pages\LogoutPage.class
+com\qa\orangehrm\tests\ScrollTest.class
+com\qa\orangehrm\tests\ChangePasswordTest.class
+com\qa\orangehrm\base\BaseTest.class
+com\qa\orangehrm\tests\LogoutTest.class
+com\qa\orangehrm\tests\LoginTest.class
